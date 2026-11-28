@@ -1,0 +1,693 @@
+contrast,a,b,metric,est,lo,hi,se_boot
+primary vs M1,Primary D0 argmax,M1 D0 argmax,auc_macro,0.0008002267379760841,-0.00403436102911471,0.005907528548402217,0.0026288840221252293
+primary vs M1,Primary D0 argmax,M1 D0 argmax,auc_distal,-0.001850309563468433,-0.005854244389739028,0.0020154034636535026,0.0020200095414513734
+primary vs M1,Primary D0 argmax,M1 D0 argmax,auc_midshaft,-5.2676946652563394e-05,-0.007442267188205176,0.0073982898233235185,0.003773716849194445
+primary vs M1,Primary D0 argmax,M1 D0 argmax,auc_proximal,0.004303666724048916,-0.00800308932756648,0.015392820732262797,0.006024281507359583
+primary vs M1,Primary D0 argmax,M1 D0 argmax,auc_hand_till,0.0015349202774302961,-0.003829120105427172,0.006959472281323258,0.0028315342995299106
+primary vs M1,Primary D0 argmax,M1 D0 argmax,log_loss,-0.006891391855506135,-0.013741570271588696,-0.0004501923014683427,0.003441014368857296
+primary vs M1,Primary D0 argmax,M1 D0 argmax,brier,-0.0022629009306782133,-0.005794023449065136,0.0011260470012181378,0.0017240624085461738
+primary vs M1,Primary D0 argmax,M1 D0 argmax,accuracy,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,balanced_accuracy,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,macro_f1,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,mcc,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,recall_distal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,recall_midshaft,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,precision_distal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,precision_midshaft,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,macro_precision,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,macro_recall,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,f1_tang,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,n_correct,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs M1,Primary D0 argmax,M1 D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,auc_macro,0.0008002267379760841,-0.00403436102911471,0.005907528548402217,0.0026288840221252293
+primary vs M1 (family row),M3(df=3),M1,auc_distal,-0.001850309563468433,-0.005854244389739028,0.0020154034636535026,0.0020200095414513734
+primary vs M1 (family row),M3(df=3),M1,auc_midshaft,-5.2676946652563394e-05,-0.007442267188205176,0.0073982898233235185,0.003773716849194445
+primary vs M1 (family row),M3(df=3),M1,auc_proximal,0.004303666724048916,-0.00800308932756648,0.015392820732262797,0.006024281507359583
+primary vs M1 (family row),M3(df=3),M1,auc_hand_till,0.0015349202774302961,-0.003829120105427172,0.006959472281323258,0.0028315342995299106
+primary vs M1 (family row),M3(df=3),M1,log_loss,-0.006891391855506135,-0.013741570271588696,-0.0004501923014683427,0.003441014368857296
+primary vs M1 (family row),M3(df=3),M1,brier,-0.0022629009306782133,-0.005794023449065136,0.0011260470012181378,0.0017240624085461738
+primary vs M1 (family row),M3(df=3),M1,accuracy,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,balanced_accuracy,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,macro_f1,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,mcc,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,recall_distal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,recall_midshaft,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,recall_proximal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,precision_distal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,precision_midshaft,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,precision_proximal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,macro_precision,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,macro_recall,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,f1_tang,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,n_correct,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs M1 (family row),M3(df=3),M1,n_pred_proximal,0.0,0.0,0.0,0.0
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,auc_macro,0.0058197436536157054,-0.0025935153644216016,0.014440609507718565,0.004426171135397835
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,auc_distal,0.0038459725321348115,-0.003507232890834866,0.010609361080485534,0.0035936782692706335
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,auc_midshaft,0.006115314625036006,-0.0034948818991735017,0.01551438816004866,0.004846082459808692
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,auc_proximal,0.007497943803676299,-0.01290622149829135,0.02898717714672865,0.010678594016995427
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,auc_hand_till,0.007023416493609602,-0.0017663668951632466,0.01586284406836972,0.00464252785779519
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,log_loss,-0.008001391282870585,-0.01462953038439956,-0.0010876162329810954,0.0035055879317367703
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,brier,-0.004884580001006056,-0.00942372578749712,-0.0001861738481989848,0.0023491426459513673
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,accuracy,0.002849002849002913,-0.0019011406844106071,0.0076045627376426506,0.002527159777410889
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,balanced_accuracy,0.0053045715931365756,0.0001237593300314703,0.01132752591373522,0.0029128350353834834
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,macro_f1,0.006791648039785214,0.00034121356137074014,0.0144358426930662,0.003663729896503246
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,mcc,0.01064114735048835,-0.004829318430428692,0.027095078473382665,0.0082434839424434
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,recall_distal,-0.002954209748892156,-0.007418397626112738,0.0,0.0020538874024339697
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,recall_midshaft,0.018867924528301883,0.003816431080022039,0.036630036630036666,0.008493084180198104
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,recall_proximal,0.0,0.0,0.0,0.0
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,precision_distal,0.0029792113718678515,-7.040047079717585e-06,0.006537643835603732,0.001721077824281313
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,precision_midshaft,0.005497022446175004,-0.01625406439936722,0.026978125468699866,0.0107600006357337
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,precision_proximal,0.0,0.0,0.0,0.0
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,macro_precision,0.002825411272680989,-0.005254584408633105,0.011055591183367387,0.004072178688576527
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,macro_recall,0.0053045715931365756,0.0001237593300314703,0.01132752591373522,0.0029128350353834834
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,f1_tang,0.004158287280287609,-0.002120154138596367,0.010908582974985415,0.003336263919510684
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,n_correct,3.0,-2.0,8.0,2.661011883122858
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs cell reference,Primary D0 argmax,Cell reference alpha=10,n_pred_proximal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),auc_macro,0.031084239888625187,0.00947466537452641,0.053728475474992723,0.01137857253755588
+primary vs age only (linear),Primary D0 argmax,Age only (linear),auc_distal,0.0014594267575975817,-0.012105956087096293,0.015282189018993848,0.0069406653075165334
+primary vs age only (linear),Primary D0 argmax,Age only (linear),auc_midshaft,0.0022387702327363312,-0.004064053391580924,0.00867762985432081,0.0032600480133169714
+primary vs age only (linear),Primary D0 argmax,Age only (linear),auc_proximal,0.08955452267554176,0.029344757113263314,0.15089036692294255,0.03029959115856209
+primary vs age only (linear),Primary D0 argmax,Age only (linear),auc_hand_till,0.047401692263875694,0.02430885886362913,0.07152858957531841,0.01209691819363716
+primary vs age only (linear),Primary D0 argmax,Age only (linear),log_loss,-0.017610043204025927,-0.028955557100054933,-0.006769602454226105,0.005651029108148569
+primary vs age only (linear),Primary D0 argmax,Age only (linear),brier,-0.0056994517615713836,-0.011338125774638965,-0.00044678299431927146,0.0028362627292803718
+primary vs age only (linear),Primary D0 argmax,Age only (linear),accuracy,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),balanced_accuracy,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),macro_f1,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),mcc,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),recall_distal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),recall_midshaft,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),recall_proximal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),precision_distal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),precision_midshaft,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),precision_proximal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),macro_precision,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),macro_recall,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),f1_tang,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),n_correct,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs age only (linear),Primary D0 argmax,Age only (linear),n_pred_proximal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",auc_macro,0.025865645498056256,0.007115311834988771,0.04410850363847315,0.009227409303766988
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",auc_distal,0.0014594267575975817,-0.012105956087096293,0.015282189018993848,0.0069406653075165334
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",auc_midshaft,0.0022387702327363312,-0.004064053391580924,0.00867762985432081,0.0032600480133169714
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",auc_proximal,0.07389873950383496,0.02694312637687314,0.12001974531866359,0.023903198167804365
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",auc_hand_till,0.029540440359536846,0.010291858991848913,0.048702515059853846,0.009752613219293174
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",log_loss,-0.010738320425487724,-0.01972189309711059,-0.0018155228439350741,0.00453390004871419
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",brier,-0.0037168008850043677,-0.008177480730449296,0.0008269365274700792,0.0023131249936953883
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",accuracy,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",balanced_accuracy,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",macro_f1,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",mcc,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",recall_distal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",recall_midshaft,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",recall_proximal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",precision_distal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",precision_midshaft,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",precision_proximal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",macro_precision,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",macro_recall,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",f1_tang,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",n_correct,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs age only (spline),Primary D0 argmax,"Age only (spline, df=3)",n_pred_proximal,0.0,0.0,0.0,0.0
+primary vs sex only,Primary D0 argmax,Sex only,auc_macro,0.13901824028817122,0.11152891798570068,0.16548037579438746,0.013443170299054362
+primary vs sex only,Primary D0 argmax,Sex only,auc_distal,0.14836457776800016,0.11652391899419338,0.18086794266029727,0.016355890883211294
+primary vs sex only,Primary D0 argmax,Sex only,auc_midshaft,0.21400488458959877,0.16935085351396537,0.25788699057617914,0.022122083134775778
+primary vs sex only,Primary D0 argmax,Sex only,auc_proximal,0.054685258506914525,0.022421052888168525,0.08483366492940005,0.015897959656866658
+primary vs sex only,Primary D0 argmax,Sex only,auc_hand_till,0.13488998878759484,0.1097382753609174,0.15984162253934692,0.01258099470737322
+primary vs sex only,Primary D0 argmax,Sex only,log_loss,-0.07164148172222695,-0.09179932647201469,-0.05163752490382296,0.00998404964649853
+primary vs sex only,Primary D0 argmax,Sex only,brier,-0.05208394184990167,-0.06720047898841303,-0.03711783404417658,0.007506653360352646
+primary vs sex only,Primary D0 argmax,Sex only,accuracy,0.03703703703703709,0.017110266159695905,0.05603038936372273,0.009934084238715663
+primary vs sex only,Primary D0 argmax,Sex only,balanced_accuracy,0.07584887080441838,0.056991612091412035,0.09485365396272515,0.009739399030861162
+primary vs sex only,Primary D0 argmax,Sex only,macro_f1,0.13343002385143465,0.10856409867847275,0.15681419011244402,0.012278809004602069
+primary vs sex only,Primary D0 argmax,Sex only,mcc,0.25333744491340093,0.19717500691251508,0.3080293991524782,0.028899454980817408
+primary vs sex only,Primary D0 argmax,Sex only,recall_distal,-0.05169867060561295,-0.06843133498678297,-0.036764424376182304,0.008269850349121309
+primary vs sex only,Primary D0 argmax,Sex only,recall_midshaft,0.2792452830188679,0.22313890654799748,0.33454545454545453,0.028113996402662576
+primary vs sex only,Primary D0 argmax,Sex only,recall_proximal,0.0,0.0,0.0,0.0
+primary vs sex only,Primary D0 argmax,Sex only,precision_distal,0.043706039784471185,0.031286394170645916,0.056592464151269936,0.006382091443662242
+primary vs sex only,Primary D0 argmax,Sex only,precision_midshaft,0.6271186440677966,0.5384615384615384,0.709925572519084,0.044622150080056266
+primary vs sex only,Primary D0 argmax,Sex only,precision_proximal,0.0,0.0,0.0,0.0
+primary vs sex only,Primary D0 argmax,Sex only,macro_precision,0.22360822795075594,0.19153637751200592,0.25352125578406937,0.016303353738781255
+primary vs sex only,Primary D0 argmax,Sex only,macro_recall,0.07584887080441838,0.056991612091412035,0.09485365396272515,0.009739399030861162
+primary vs sex only,Primary D0 argmax,Sex only,f1_tang,0.1621757114657451,0.13779522360493762,0.18532580374257562,0.01235851531328178
+primary vs sex only,Primary D0 argmax,Sex only,n_correct,39.0,18.0,59.0,10.459040372460391
+primary vs sex only,Primary D0 argmax,Sex only,n_distal_to_proximal,0.0,0.0,0.0,0.0
+primary vs sex only,Primary D0 argmax,Sex only,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+primary vs sex only,Primary D0 argmax,Sex only,n_pred_proximal,0.0,0.0,0.0,0.0
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,auc_macro,-0.00579829316332281,-0.012698728026158743,0.0009365389299253477,0.003482497750372722
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,auc_distal,-0.005401646814796157,-0.01025429230578472,-0.000665703548094475,0.002428676882623534
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,auc_midshaft,-0.00023944066660286367,-0.01422850870715429,0.012639449287159432,0.006754699915449899
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,auc_proximal,-0.011753792008569075,-0.028572026143008182,0.004046937906995641,0.008230039839885087
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,auc_hand_till,0.0029535234629851637,-0.0044478569562546475,0.01035796908203755,0.003737579158901847
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,log_loss,0.21951172758431237,0.1838566471389221,0.2551862625935778,0.018102693449650684
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,brier,0.14354580678560097,0.11913193983634947,0.16757401418257767,0.012219815533832331
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,accuracy,-0.11680911680911688,-0.15304546548100126,-0.08174904942965777,0.01786529221543435
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,balanced_accuracy,0.12008595647290216,0.08179845409552522,0.1571309317294854,0.019324988624471014
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,macro_f1,0.09403669718121571,0.0601154208589461,0.12698222048232144,0.01738946588680301
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,mcc,0.02533650784424868,-0.031263543021976724,0.08115857437814536,0.02911453342521873
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,recall_distal,-0.361890694239291,-0.39848675604970574,-0.3241572010119836,0.018598843925258415
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,precision_distal,0.10578415361789784,0.0782544990323738,0.13462856152173996,0.01482040739403986
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,precision_proximal,0.2074688796680498,0.15652090939263194,0.2592631334263133,0.026089635698438755
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,macro_precision,0.051862588474646254,0.01873008979117472,0.08460133723386667,0.017198854820015385
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,macro_recall,0.12008595647290216,0.08179845409552522,0.1571309317294854,0.019324988624471014
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,f1_tang,0.08569650204608531,0.053298832717059326,0.11785705105905771,0.016648869351839575
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,n_correct,-123.0,-161.0,-86.0,18.805127868937333
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,n_distal_to_proximal,144.0,122.0,166.02499999999986,11.302501538177744
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,n_midshaft_to_proximal,47.0,34.0,61.0,6.80712953499881
+D4 vs D0 (primary),Primary D4 cost-sensitive,Primary D0 argmax,n_pred_proximal,241.0,215.0,268.0,13.901187773379489
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,auc_macro,-0.020432019155525283,-0.03618521529353703,-0.0035712323137838727,0.00820465869681028
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,auc_distal,-0.004317388981426196,-0.0095128712959318,0.0009920840718622857,0.0027041402767337156
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,auc_midshaft,-0.0019969351594675278,-0.010174478906109532,0.0058739303013955295,0.004131564848461117
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,auc_proximal,-0.05498173332568235,-0.1010724664023336,-0.005818121494330586,0.023597051894005728
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,auc_hand_till,-0.007332805897505845,-0.02322746778567835,0.009139293968247331,0.00819281106794075
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,log_loss,0.21899995693926522,0.18345060879531475,0.2549012713621497,0.01810480368456151
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,brier,0.14266410113931682,0.11877918857757738,0.1662865235939253,0.012063381253838467
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,accuracy,-0.11870845204178537,-0.15465262798438004,-0.08451641214674394,0.0179657569745389
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,balanced_accuracy,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,macro_f1,0.09267532657651789,0.05889128231368364,0.12544242139904194,0.017371151814176984
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,mcc,0.024386388316162466,-0.03236216518929975,0.08045624308572778,0.029132445633365787
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,recall_distal,-0.36484490398818326,-0.402332361516035,-0.3269477948613304,0.018723646935393124
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,precision_distal,0.10654167472027143,0.07877012497952661,0.13578111761711886,0.014898546415480555
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,precision_proximal,0.20491803278688525,0.15502457931556063,0.2564150943396226,0.025785395654638717
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,macro_precision,0.051264813215049276,0.017847777947141746,0.08388280107176506,0.017169871575095107
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,macro_recall,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,f1_tang,0.08491900094508559,0.052273620940288264,0.11733478781188757,0.01663343887002198
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,n_correct,-125.0,-163.0,-89.0,18.910807844369405
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,n_distal_to_proximal,146.0,124.0,169.0,11.429042633035975
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+D4 vs D0 (M1),M1 D4 cost-sensitive,M1 D0 argmax,n_pred_proximal,244.0,217.0,272.0,14.013968867230505
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,auc_macro,-0.00579829316332281,-0.012698728026158743,0.0009365389299253477,0.003482497750372722
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,auc_distal,-0.005401646814796157,-0.01025429230578472,-0.000665703548094475,0.002428676882623534
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,auc_midshaft,-0.00023944066660286367,-0.01422850870715429,0.012639449287159432,0.006754699915449899
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,auc_proximal,-0.011753792008569075,-0.028572026143008182,0.004046937906995641,0.008230039839885087
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,auc_hand_till,0.0029535234629851637,-0.0044478569562546475,0.01035796908203755,0.003737579158901847
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,log_loss,0.2194370664545926,0.1838416692103407,0.25524247921277465,0.018115476905916653
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,brier,0.14346937059332404,0.11906805812930456,0.16754357502264547,0.012228706355952117
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,accuracy,-0.11680911680911688,-0.15304546548100126,-0.08174904942965777,0.01786529221543435
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,balanced_accuracy,0.12008595647290216,0.08179845409552522,0.1571309317294854,0.019324988624471014
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,macro_f1,0.09403669718121571,0.0601154208589461,0.12698222048232144,0.01738946588680301
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,mcc,0.02533650784424868,-0.031263543021976724,0.08115857437814536,0.02911453342521873
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,recall_distal,-0.361890694239291,-0.39848675604970574,-0.3241572010119836,0.018598843925258415
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,precision_distal,0.10578415361789784,0.0782544990323738,0.13462856152173996,0.01482040739403986
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,precision_proximal,0.2074688796680498,0.15652090939263194,0.2592631334263133,0.026089635698438755
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,macro_precision,0.051862588474646254,0.01873008979117472,0.08460133723386667,0.017198854820015385
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,macro_recall,0.12008595647290216,0.08179845409552522,0.1571309317294854,0.019324988624471014
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,f1_tang,0.08569650204608531,0.053298832717059326,0.11785705105905771,0.016648869351839575
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,n_correct,-123.0,-161.0,-86.0,18.805127868937333
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,n_distal_to_proximal,144.0,122.0,166.02499999999986,11.302501538177744
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,n_midshaft_to_proximal,47.0,34.0,61.0,6.80712953499881
+D4+temperature vs D0 (primary),Primary D4 + temperature,Primary D0 argmax,n_pred_proximal,241.0,215.0,268.0,13.901187773379489
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,auc_macro,0.0003809231716155326,-0.0017976951494487077,0.0026273056022902666,0.0011448383632628194
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,auc_distal,0.0024356516546717444,0.0003803713285988361,0.00480016659753952,0.0010908939057221
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,auc_midshaft,-0.0012259362130064844,-0.0027667627043289032,9.795923693134958e-05,0.0007343308075298877
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,auc_proximal,-6.694592681855127e-05,-0.0058370111922879855,0.005634153038288749,0.002930495316525992
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,auc_hand_till,-0.0005288669846513772,-0.0029066052017066926,0.0017961064624179863,0.001207557276926807
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,log_loss,0.0003413013638332574,-0.00035338066907811825,0.0010599631548688841,0.0003645848888824473
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,brier,0.0001780938240858454,-0.00016875526128933837,0.000534857132897655,0.0001837934383032024
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,accuracy,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,balanced_accuracy,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,macro_f1,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,mcc,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,recall_distal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,recall_midshaft,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,precision_distal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,precision_midshaft,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,macro_precision,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,macro_recall,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,f1_tang,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,n_correct,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+D4+Dirichlet vs D0 (primary),Primary D4 + Dirichlet,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,auc_macro,0.029202398640950422,0.014419966587746092,0.04423935352838083,0.0076324909283110665
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,auc_distal,0.01674117665545749,0.0030543680848600465,0.03013043585558458,0.007074866549761502
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,auc_midshaft,0.02067570156115306,0.0033029674060584603,0.03781203157696323,0.008885197331734459
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,auc_proximal,0.05019031770624127,0.018835062200816495,0.08384657183895175,0.016791237763742653
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,auc_hand_till,0.03287002339146916,0.01789656857456599,0.04817437560776196,0.007669668604862961
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,log_loss,-0.03149972053158567,-0.04271213508061947,-0.01981254322242706,0.005811910570163899
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,brier,-0.012340952934150717,-0.018880292543764398,-0.005353249532613128,0.0034278969724630477
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,accuracy,0.0009496676163341933,-0.0019029495718363432,0.003805899143672689,0.0016501687798443569
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,balanced_accuracy,-0.00027312505225607353,-0.0036689186070606675,0.001990423820745895,0.001473854040723985
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,macro_f1,-0.0004050949872817511,-0.004525607419334111,0.0023879238795188286,0.0018157033824296282
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,mcc,0.0023496234113857817,-0.007628209590136821,0.012010248149731735,0.005085719557158491
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,recall_distal,0.002954209748892156,0.0,0.007418397626112738,0.0020538874024339697
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,recall_midshaft,-0.0037735849056603765,-0.01244942946058092,0.0,0.0038842610287299064
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,precision_distal,-6.38518636763008e-05,-0.0021443761592276982,0.0013944889514921899,0.00088965487706069
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,precision_midshaft,0.007663964627855568,-0.00661045089343035,0.024836742671444197,0.008249065543629
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,macro_precision,0.0025333709213931077,-0.0027432169321663486,0.008732037372532487,0.0029950142713217457
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,macro_recall,-0.00027312505225607353,-0.0036689186070606675,0.001990423820745895,0.001473854040723985
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,f1_tang,0.001031837616021214,-0.0030530511100895544,0.005054150963884787,0.0020849045073738012
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,n_correct,1.0,-2.0,4.0,1.7374340530058319
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ceiling vs primary,Test-sample ceiling,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,auc_macro,-0.024954623261544073,-0.04135632613420409,-0.007843037344649393,0.008551869809574082
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,auc_distal,-0.027379474527797765,-0.04304420486436809,-0.011717716884362154,0.008029752981204336
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,auc_midshaft,-0.036600900296906436,-0.054780869127045384,-0.018038148263208903,0.009331330226471545
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,auc_proximal,-0.01088349495992802,-0.04836087362061249,0.026987887613590486,0.019069242742342132
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,auc_hand_till,-0.02198038594878149,-0.03860466219955392,-0.004303928170430487,0.008735765959361215
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,log_loss,0.023898391515933537,0.011987629242046778,0.03528418113189465,0.005964254763224142
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,brier,0.017263214506116065,0.009407609582192987,0.0247660266919576,0.003927390531498146
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,accuracy,-0.01614434947768284,-0.026590693257359965,-0.005703422053231932,0.005313121453332849
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,balanced_accuracy,-0.026742101204908886,-0.0389328331573596,-0.015295403584016647,0.006104553845913584
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,macro_f1,-0.03583104475599169,-0.0519006674936186,-0.02073507113852296,0.007936872965516737
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,mcc,-0.06365137456637288,-0.09827650076758013,-0.02980371267377242,0.017701931266643992
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,recall_distal,0.010339734121122546,0.003052971770783892,0.01872306296014505,0.0038756939064943647
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,recall_midshaft,-0.09056603773584904,-0.12648221343873514,-0.05769230769230768,0.017948324922912935
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,precision_distal,-0.0175588510943272,-0.025114676807659858,-0.010323631141255164,0.0039029630099927104
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,precision_midshaft,-0.024709005513579685,-0.08213256255939184,0.032868128533632614,0.028065865308728552
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,macro_precision,-0.014089285535968998,-0.03449167909431251,0.006166243339181887,0.010010770240075142
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,macro_recall,-0.026742101204908886,-0.0389328331573596,-0.015295403584016647,0.006104553845913584
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,f1_tang,-0.02099058500698958,-0.03551345132491797,-0.006674744814860573,0.007366989751453491
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,n_correct,-17.0,-28.0,-6.0,5.593983024021124
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+cross-fitted ceiling vs primary,Cross-fitted test-cell reference,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,auc_macro,0.0008939130640457371,-0.00495563632827074,0.006408894889696375,0.00295756866842968
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,auc_distal,0.001850309563468433,-0.002015403463653503,0.005854244389739025,0.0020200095414513734
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,auc_midshaft,-0.00042141557322106227,-0.0078087817098364655,0.006846852253309612,0.003762948899161345
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,auc_proximal,0.0012528452018898406,-0.012540208174101756,0.014514187077112321,0.007050592919234811
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,auc_hand_till,-0.0005398726671824727,-0.006755109929262347,0.005372497462209161,0.0031930948614466797
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,log_loss,0.007024761444662686,0.000564499000181833,0.013780398819536098,0.0034265868028612594
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,brier,0.0024141188744410957,-0.00103324784747493,0.005990563489666962,0.0017484669078563348
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,accuracy,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,balanced_accuracy,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,macro_f1,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,mcc,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,recall_distal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,recall_midshaft,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,precision_distal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,precision_midshaft,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,macro_precision,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,macro_recall,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,f1_tang,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,n_correct,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML LR standard vs primary,ML LR standard,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,auc_macro,-0.021232245893501367,-0.03671466189006308,-0.00443145426461924,0.00804239238305497
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,auc_distal,-0.0024670794179577626,-0.006104320928306041,0.0010846331777987037,0.0018309106544893696
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,auc_midshaft,-0.0019442582128149644,-0.015197120699559762,0.01091578060663191,0.00662394738277017
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,auc_proximal,-0.05928540004973126,-0.10299509387141387,-0.011341381299661812,0.02274402766080072
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,auc_hand_till,-0.008867726174936141,-0.024422323216936454,0.008265370224559962,0.008082378926533186
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,log_loss,0.22592046455388037,0.18954181370928985,0.26207554972699354,0.01821358826391326
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,brier,0.1449535226256155,0.12101491502234314,0.16838506403006762,0.012188504562494944
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,accuracy,-0.11870845204178537,-0.15465262798438004,-0.08451641214674394,0.0179657569745389
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,balanced_accuracy,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,macro_f1,0.09267532657651789,0.05889128231368364,0.12544242139904194,0.017371151814176984
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,mcc,0.024386388316162466,-0.03236216518929975,0.08045624308572778,0.029132445633365787
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,recall_distal,-0.36484490398818326,-0.402332361516035,-0.3269477948613304,0.018723646935393124
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,precision_distal,0.10654167472027143,0.07877012497952661,0.13578111761711886,0.014898546415480555
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,precision_proximal,0.20491803278688525,0.15502457931556063,0.2564150943396226,0.025785395654638717
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,macro_precision,0.051264813215049276,0.017847777947141746,0.08388280107176506,0.017169871575095107
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,macro_recall,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,f1_tang,0.08491900094508559,0.052273620940288264,0.11733478781188757,0.01663343887002198
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,n_correct,-125.0,-163.0,-89.0,18.910807844369405
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,n_distal_to_proximal,146.0,124.0,169.0,11.429042633035975
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML LR cost_sensitive vs primary,ML LR cost_sensitive,Primary D0 argmax,n_pred_proximal,244.0,217.0,272.0,14.013968867230505
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,auc_macro,-0.022126158957547104,-0.038788412674508825,-0.00473786171451778,0.008599379411999616
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,auc_distal,-0.004317388981426196,-0.0095128712959318,0.0009920840718622857,0.0027041402767337156
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,auc_midshaft,-0.001522842639593902,-0.009787207406187786,0.00642329954006674,0.004144911316470526
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,auc_proximal,-0.0605382452516211,-0.10906219501775,-0.009516101005644397,0.024771903836386343
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,auc_hand_till,-0.008327853507753669,-0.024828293626897105,0.00915215780266378,0.008565297745437779
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,log_loss,0.2188957031092177,0.18330453024586446,0.25472428371362044,0.018110064162278273
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,brier,0.1425394037511744,0.1185630217308644,0.16622414199207633,0.012077055771921192
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,accuracy,-0.11870845204178537,-0.15465262798438004,-0.08451641214674394,0.0179657569745389
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,balanced_accuracy,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,macro_f1,0.09267532657651789,0.05889128231368364,0.12544242139904194,0.017371151814176984
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,mcc,0.024386388316162466,-0.03236216518929975,0.08045624308572778,0.029132445633365787
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,recall_distal,-0.36484490398818326,-0.402332361516035,-0.3269477948613304,0.018723646935393124
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,precision_distal,0.10654167472027143,0.07877012497952661,0.13578111761711886,0.014898546415480555
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,precision_proximal,0.20491803278688525,0.15502457931556063,0.2564150943396226,0.025785395654638717
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,macro_precision,0.051264813215049276,0.017847777947141746,0.08388280107176506,0.017169871575095107
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,macro_recall,0.1191012198899381,0.0802622040426492,0.1558790989683165,0.019326254348128295
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,f1_tang,0.08491900094508559,0.052273620940288264,0.11733478781188757,0.01663343887002198
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,n_correct,-125.0,-163.0,-89.0,18.910807844369405
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,n_distal_to_proximal,146.0,124.0,169.0,11.429042633035975
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML LR cost-sensitive vs standard,ML LR cost_sensitive,ML LR standard,n_pred_proximal,244.0,217.0,272.0,14.013968867230505
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,auc_macro,-0.00951958783696405,-0.017383005504944694,-0.0016734328259661313,0.0039937406847150286
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,auc_distal,-0.012704673308400638,-0.020972857501520642,-0.004896927658087452,0.004134003825694097
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,auc_midshaft,-0.014706445742745045,-0.023087276792530708,-0.0063170366961229065,0.004404682887085331
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,auc_proximal,-0.0011476444597463553,-0.020667133972342152,0.01705900830282056,0.009693155407534012
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,auc_hand_till,-0.014772563595060184,-0.02319250247548687,-0.00643282812423284,0.004260767779744642
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,log_loss,0.014002893442822684,0.0048839138244452275,0.023152297287659968,0.00470810643429511
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,brier,0.010258931173907804,0.0038699168900876257,0.016486790574057327,0.003250982596047183
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,accuracy,-0.021842355175688555,-0.037073125178627694,-0.006634757226703452,0.007917811766372485
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,balanced_accuracy,-0.012855457391562908,-0.02858793366219427,0.002943375222528654,0.008017269265866213
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,macro_f1,-0.01651473216909033,-0.035315284817767675,0.002876815761012234,0.009673245765313893
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,mcc,-0.05332116009878271,-0.09926491758844783,-0.005377768520133313,0.023650106182068063
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,recall_distal,-0.03101920236336786,-0.04833901320624174,-0.013432835820895495,0.008812817134981542
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,recall_midshaft,-0.007547169811320753,-0.05263692768506631,0.03887270380673133,0.02265772705459494
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,precision_distal,0.00031588661208648006,-0.010486808579667372,0.011783449076858969,0.0057490829420339794
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,precision_midshaft,-0.14389716755772947,-0.21287877324317794,-0.07594327864756957,0.035427502175666724
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,macro_precision,-0.04786042698188098,-0.07256551334031615,-0.022863804506603864,0.012741777767669398
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,macro_recall,-0.012855457391562908,-0.02858793366219427,0.002943375222528654,0.008017269265866213
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,f1_tang,-0.029895595720986046,-0.048518676818095074,-0.010030626770694294,0.009802087264705708
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,n_correct,-23.0,-39.0,-7.0,8.336477219198352
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML GNB standard vs primary,ML GNB standard,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,auc_macro,-0.00917264599219414,-0.014760969463262177,-0.003952569733615436,0.0028030763747326276
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,auc_distal,-0.018821301737955265,-0.029524462450163384,-0.00845951188374695,0.00536444859451395
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,auc_midshaft,0.0010679053730484611,-0.005139948346383508,0.0071063591694947165,0.0030938223449069584
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,auc_proximal,-0.009764541611675392,-0.02122997064353012,0.00039984545271306844,0.00565745869565438
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,auc_hand_till,-0.004086891160829942,-0.01037948979708111,0.0023870654588485835,0.003234948905525857
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,log_loss,0.2289114859423913,0.19137570571060922,0.2683725470282224,0.019623113682492525
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,brier,0.138045356971573,0.1140420937183184,0.1629679046160355,0.012475254882006992
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,accuracy,-0.11775878442545118,-0.15384980988593155,-0.08348948262992709,0.01792979158190853
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,balanced_accuracy,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,macro_f1,0.09331689227129497,0.05938804973886381,0.12629070096428696,0.017378262772236395
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,mcc,0.0252571224717677,-0.03112007103997518,0.08127461187196262,0.02910879104342866
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,recall_distal,-0.3633677991137372,-0.3997102526002971,-0.32585676913015055,0.018663789451942314
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,precision_distal,0.10695615830591665,0.07906642149697216,0.1358499486467551,0.014873641108719771
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,precision_proximal,0.205761316872428,0.15583910253170954,0.2575123553127845,0.025909754917565517
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,macro_precision,0.05168406910544526,0.01842236048816254,0.08425506358485556,0.017177798413830707
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,macro_recall,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,f1_tang,0.08537267575430701,0.05290800763185003,0.11736573831299241,0.01664119070259237
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,n_correct,-124.0,-162.0,-88.0,18.87305293436999
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,n_distal_to_proximal,145.0,123.0,168.0,11.371254447678888
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML GNB cost_sensitive vs primary,ML GNB cost_sensitive,Primary D0 argmax,n_pred_proximal,243.0,216.97500000000005,270.0,13.970659233182408
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,auc_macro,0.0003469418447699102,-0.007453129992773028,0.008255514829142968,0.004052729678136734
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,auc_distal,-0.006116628429554627,-0.009171735485048457,-0.003346532318919249,0.0014819973497683047
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,auc_midshaft,0.015774351115793506,0.004265363930700336,0.02678461482085374,0.005760179317746408
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,auc_proximal,-0.008616897151929037,-0.02933124166415189,0.013583564668607856,0.01094024421860702
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,auc_hand_till,0.010685672434230242,0.0020954777870816803,0.0197441558342667,0.004421998947695897
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,log_loss,0.21490859249956862,0.17912686933475885,0.251264149295668,0.01844404280155572
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,brier,0.1277864257976652,0.10449922508871376,0.1508725613453691,0.011735478882217236
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,accuracy,-0.09591642924976262,-0.13213242050844207,-0.05953103998504973,0.018459473412184062
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,balanced_accuracy,0.13244904557298304,0.08964000540428489,0.17206809569010642,0.02081494248883881
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,macro_f1,0.1098316244403853,0.07140525540988212,0.14622485942137417,0.018856303243940924
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,mcc,0.07857828257055041,0.014854008441763355,0.1394754376778627,0.031482214628267904
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,recall_distal,-0.3323485967503693,-0.3682678311499271,-0.2965667322984542,0.018171069636002145
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,recall_midshaft,0.2792452830188679,0.20531601334901659,0.34729397853374566,0.03574246932276783
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,precision_distal,0.10664027169383017,0.07823329776061241,0.13547943447206973,0.014769107933218327
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,precision_midshaft,-0.01376810030427933,-0.09084582967042443,0.06576132637342537,0.039726774821835925
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,precision_proximal,0.205761316872428,0.15583910253170954,0.2575123553127845,0.025909754917565517
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,macro_precision,0.09954449608732624,0.06193956996702551,0.13726220837249856,0.01881306341761683
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,macro_recall,0.13244904557298304,0.08964000540428489,0.17206809569010642,0.02081494248883881
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,f1_tang,0.11526827147529306,0.07775735803963052,0.1524753937041854,0.01878010817825411
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,n_correct,-101.0,-139.0,-62.975000000000136,19.433749877909786
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,n_distal_to_proximal,145.0,123.0,168.0,11.371254447678888
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML GNB cost-sensitive vs standard,ML GNB cost_sensitive,ML GNB standard,n_pred_proximal,243.0,216.97500000000005,270.0,13.970659233182408
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,auc_macro,-0.05649829834739606,-0.08178944246865245,-0.030912679960397184,0.012913324504686083
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,auc_distal,-0.028053207203243335,-0.04944698797733839,-0.0060449246587327985,0.011043782064004526
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,auc_midshaft,-0.03569581457714788,-0.0682156562729974,-0.002834368856581894,0.017135333481706427
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,auc_proximal,-0.10574587326179685,-0.15890796634977108,-0.05219374126666876,0.027604737751999793
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,auc_hand_till,-0.0585330237012186,-0.08432668255570112,-0.033371709989050306,0.012968789440457153
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,log_loss,0.03718089916300704,0.02257837354248746,0.05159927125562868,0.007182161633884587
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,brier,0.020974700365275933,0.01204824624035846,0.02977468171437565,0.004442072780030534
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,accuracy,-0.01139601139601143,-0.02279202279202286,0.0,0.006030619158545803
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,balanced_accuracy,-0.0258112464349749,-0.0386163167233525,-0.013871464319899897,0.00649896936515709
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,macro_f1,-0.0357109888522083,-0.05258800022974282,-0.019647803423798082,0.008540351383816352
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,mcc,-0.04809393660964803,-0.08656826321335657,-0.01013377617077345,0.020147251908044343
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,recall_distal,0.020679468242245203,0.010801638176638116,0.03221201530250785,0.005459298687621577
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,recall_midshaft,-0.09811320754716982,-0.13545816733067725,-0.0641509433962264,0.018854749954563287
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,precision_distal,-0.017243260940739913,-0.02564333715412888,-0.00943528362119567,0.004220198293494653
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,precision_midshaft,0.030415602507545825,-0.038041713092592785,0.10301937789444575,0.035985247703934235
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,macro_precision,0.0043907805222686,-0.019837705836228042,0.029709179734480857,0.012658187065625114
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,macro_recall,-0.0258112464349749,-0.0386163167233525,-0.013871464319899897,0.00649896936515709
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,f1_tang,-0.0123263054983343,-0.0290511863506499,0.0037277198773784112,0.008482564169539896
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,n_correct,-12.0,-24.0,0.0,6.350495425246209
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML SVM standard vs primary,ML SVM standard,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,auc_macro,-0.01366614048587822,-0.027172579643681544,0.0006163546077639206,0.007055950536537364
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,auc_distal,-0.0001492818756089198,-0.007187243067234423,0.006809710556102087,0.0035858989051252405
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,auc_midshaft,0.004817546212048551,-0.003367159798705513,0.013946966419448644,0.00431301308957559
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,auc_proximal,-0.04566668579407429,-0.0856849311198796,-0.0035808960269128397,0.02062698248647317
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,auc_hand_till,-0.008279495459339814,-0.020905002463788402,0.005430855474166794,0.0067046118122686
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,log_loss,0.007483047719307967,-0.0005808571781522106,0.015271403047555431,0.0040746860294637996
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,brier,0.003912546923403759,-0.0016468456097527917,0.00963239256561159,0.002816973027963182
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,accuracy,-0.005698005698005715,-0.01806083650190105,0.006635228468393996,0.0063201704639061045
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,balanced_accuracy,0.010059177094655425,-0.0015037093698342214,0.022910842526815817,0.006183994469450002
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,macro_f1,0.011106206475210934,-0.0023654690302680717,0.025994254975229503,0.007356311746895956
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,mcc,-0.0030666158774210195,-0.03731343209987347,0.03262841792548188,0.01781606215488924
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,recall_distal,-0.033973412112260015,-0.048107151638624425,-0.021398002853067033,0.006891860909829578
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,recall_midshaft,0.0641509433962264,0.03332644628099174,0.10108303249097472,0.01716375347239645
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,precision_distal,0.007315172298026362,-0.00028016634252728213,0.015910128037043583,0.004070530055098831
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,precision_midshaft,-0.06190125276344882,-0.1117313278393202,-0.015426478656593436,0.0253082500198111
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,macro_precision,-0.018195360155140783,-0.036146768012026514,-0.0006395554619491468,0.009328544781334458
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,macro_recall,0.010059177094655425,-0.0015037093698342214,0.022910842526815817,0.006183994469450002
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,f1_tang,-0.0035808812927650147,-0.017470047341900052,0.010892694768087227,0.007285177949005875
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,n_correct,-6.0,-19.0,7.0,6.655132560264848
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML SVM cost_sensitive vs primary,ML SVM cost_sensitive,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,auc_macro,0.04283215786151784,0.017698840328350646,0.06811594062057993,0.012614603528246447
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,auc_distal,0.027903925327634416,0.007941770764497886,0.049467720359045564,0.010569356215064602
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,auc_midshaft,0.04051336078919643,0.010520229878413438,0.07301876636070423,0.016223090953932193
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,auc_proximal,0.06007918746772256,0.0015653362018238576,0.11904043456752439,0.02998758968452029
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,auc_hand_till,0.05025352824187879,0.02489287108482142,0.07611985198023014,0.013002680371017818
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,log_loss,-0.029697851443699075,-0.04449535437181558,-0.013934587209073937,0.0078677524271555
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,brier,-0.017062153441872174,-0.027001172234729687,-0.006191998569132963,0.005382134660870083
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,accuracy,0.005698005698005715,-0.012334258673600856,0.02281368821292773,0.008734914015028428
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,balanced_accuracy,0.035870423529630324,0.01875335058437571,0.05339507053847918,0.008733471637668386
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,macro_f1,0.046817195327419237,0.025030208054719578,0.06849797680257759,0.010951879437337816
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,mcc,0.04502732073222701,-0.006724299048059352,0.09722209586902826,0.026088962216051326
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,recall_distal,-0.05465288035450522,-0.07213690166009076,-0.03879197928978873,0.008594946674446045
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,recall_midshaft,0.16226415094339622,0.1156909582475652,0.212,0.024808790254828357
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,recall_proximal,0.0,0.0,0.0,0.0
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,precision_distal,0.024558433238766275,0.012924051974035827,0.0362910628291326,0.005870747951777093
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,precision_midshaft,-0.09231685527099465,-0.18093973343635317,-0.008653912685985523,0.04363602535307349
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,precision_proximal,0.0,0.0,0.0,0.0
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,macro_precision,-0.022586140677409383,-0.053372011039917455,0.007441380956586749,0.015553574094451132
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,macro_recall,0.035870423529630324,0.01875335058437571,0.05339507053847918,0.008733471637668386
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,f1_tang,0.008745424205569285,-0.012440216100125488,0.030230201071145345,0.010836669826399305
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,n_correct,6.0,-13.0,24.0,9.198478121400026
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML SVM cost-sensitive vs standard,ML SVM cost_sensitive,ML SVM standard,n_pred_proximal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,auc_macro,-0.002147682774245818,-0.006440382176676595,0.002157643686953755,0.0021740011585748573
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,auc_distal,-0.0002887425751908479,-0.0020249711648881695,0.0014205429861953273,0.0008777841141677469
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,auc_midshaft,0.0016018580595728027,-0.0014690746348659633,0.004495790029545001,0.0015064950842279376
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,auc_proximal,-0.007756163807119187,-0.0198315494476801,0.005092317009571859,0.006326671600967911
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,auc_hand_till,-0.003202678724542607,-0.007689015793292199,0.0012162769467684992,0.0022749816143566217
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,log_loss,0.0016734460005950469,-0.0018869949904787812,0.005462040867726711,0.0018540713661424396
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,brier,0.0005956832301428627,-0.0014198656894671103,0.0027408506402476105,0.0010595261683826803
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,accuracy,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,balanced_accuracy,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,macro_f1,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,mcc,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,recall_distal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,recall_midshaft,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,precision_distal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,precision_midshaft,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,macro_precision,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,macro_recall,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,f1_tang,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,n_correct,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML RF standard vs primary,ML RF standard,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,auc_macro,-0.004142966050336705,-0.010107395365930945,0.0017696696512859151,0.0029644711599860355
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,auc_distal,-0.003840079826518683,-0.00829573463091,0.0004310085166108577,0.0022554355125120953
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,auc_midshaft,0.0012235418063403225,-0.01123742508868028,0.012847568780148188,0.006097831940076374
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,auc_proximal,-0.009812360130831421,-0.02420273646661474,0.0034481747455639093,0.007075147090979879
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,auc_hand_till,0.0025903443088024503,-0.0038529875171870423,0.009210955805819848,0.0033776787659337546
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,log_loss,0.2192974983920759,0.1839936949600094,0.25384561622546187,0.01793753292652806
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,brier,0.14320448220578047,0.11980697797831621,0.16627101451588436,0.012039431718377496
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,accuracy,-0.10161443494776834,-0.13554823871147598,-0.07115580905959695,0.016409510874408582
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,balanced_accuracy,0.11112299557437649,0.0752985244024554,0.14845173421804203,0.018847733011151824
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,macro_f1,0.09629941462385366,0.06467478968474906,0.1284792022107304,0.01636227925783191
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,mcc,0.014108515140857258,-0.039068812766510044,0.06830517472939097,0.028007330372951472
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,recall_distal,-0.3057607090103398,-0.3429002111592581,-0.27082720588235293,0.01802147809462788
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,recall_midshaft,0.18867924528301888,0.1438262239176926,0.2355212355212355,0.02370803394243432
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,precision_distal,0.07519034998173768,0.05043605023685734,0.10030700473997602,0.012899503698446906
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,precision_midshaft,-0.10611024070645203,-0.17158986726874656,-0.04380244845401108,0.03302504740753758
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,precision_proximal,0.20491803278688525,0.15502457931556063,0.2564150943396226,0.025785395654638717
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,macro_precision,0.0579993806873903,0.02638496720598851,0.08967531593497727,0.016263716060584604
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,macro_recall,0.11112299557437649,0.0752985244024554,0.14845173421804203,0.018847733011151824
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,f1_tang,0.08475586488406878,0.05291494635345728,0.11534486627097508,0.016105382283396495
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,n_correct,-107.0,-143.0,-75.0,17.273631260347642
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,n_distal_to_proximal,146.0,124.0,169.0,11.429042633035975
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML RF cost_sensitive vs primary,ML RF cost_sensitive,Primary D0 argmax,n_pred_proximal,244.0,217.0,272.0,14.013968867230505
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,auc_macro,-0.0019952832760908867,-0.00923027081393987,0.004479580062393579,0.003477212822825349
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,auc_distal,-0.003551337251327835,-0.007789146023049028,0.00044876225073420435,0.0020928550890924763
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,auc_midshaft,-0.0003783162532324802,-0.011792999320265654,0.010220941817090363,0.00556851788186769
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,auc_proximal,-0.002056196323712234,-0.020766192409524438,0.014823123619228702,0.0090935766129773
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,auc_hand_till,0.005793023033345057,-0.0014413978965394838,0.012726514040792735,0.003642940071355147
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,log_loss,0.21762405239148086,0.18192630757458758,0.25278775553298,0.017964389493323206
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,brier,0.1426087989756376,0.1189103157837189,0.1663086441844425,0.012145157636438645
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,accuracy,-0.10161443494776834,-0.13554823871147598,-0.07115580905959695,0.016409510874408582
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,balanced_accuracy,0.11112299557437649,0.0752985244024554,0.14845173421804203,0.018847733011151824
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,macro_f1,0.09629941462385366,0.06467478968474906,0.1284792022107304,0.01636227925783191
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,mcc,0.014108515140857258,-0.039068812766510044,0.06830517472939097,0.028007330372951472
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,recall_distal,-0.3057607090103398,-0.3429002111592581,-0.27082720588235293,0.01802147809462788
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,recall_midshaft,0.18867924528301888,0.1438262239176926,0.2355212355212355,0.02370803394243432
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,precision_distal,0.07519034998173768,0.05043605023685734,0.10030700473997602,0.012899503698446906
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,precision_midshaft,-0.10611024070645203,-0.17158986726874656,-0.04380244845401108,0.03302504740753758
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,precision_proximal,0.20491803278688525,0.15502457931556063,0.2564150943396226,0.025785395654638717
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,macro_precision,0.0579993806873903,0.02638496720598851,0.08967531593497727,0.016263716060584604
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,macro_recall,0.11112299557437649,0.0752985244024554,0.14845173421804203,0.018847733011151824
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,f1_tang,0.08475586488406878,0.05291494635345728,0.11534486627097508,0.016105382283396495
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,n_correct,-107.0,-143.0,-75.0,17.273631260347642
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,n_distal_to_proximal,146.0,124.0,169.0,11.429042633035975
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML RF cost-sensitive vs standard,ML RF cost_sensitive,ML RF standard,n_pred_proximal,244.0,217.0,272.0,14.013968867230505
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,auc_macro,-0.003433863719115915,-0.011311889026251009,0.00415253941415404,0.003885375840394024
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,auc_distal,0.003936327351582447,-4.650783847454371e-05,0.008163436430157522,0.002079169499706607
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,auc_midshaft,0.0016760846662197126,-0.0058581238650665095,0.009393780140452173,0.0038319664821804184
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,auc_proximal,-0.015914003175149682,-0.03689047607328047,0.004604204686473425,0.010402385693463592
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,auc_hand_till,-0.005595757681819968,-0.013989694988890071,0.0022586787214930524,0.00412448800133732
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,log_loss,0.0011410199766500595,-0.002877420963114002,0.005053899346369689,0.002037655975513083
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,brier,0.00015033942234887743,-0.0022082843586977083,0.0024757485921868454,0.001191177243772212
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,accuracy,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,balanced_accuracy,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,macro_f1,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,mcc,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,recall_distal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,recall_midshaft,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,recall_proximal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,precision_distal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,precision_midshaft,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,precision_proximal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,macro_precision,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,macro_recall,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,f1_tang,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,n_correct,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,n_distal_to_proximal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+ML GB standard vs primary,ML GB standard,Primary D0 argmax,n_pred_proximal,0.0,0.0,0.0,0.0
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,auc_macro,-0.004395197376222182,-0.011651675792814722,0.002853356777118244,0.0037575224162757818
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,auc_distal,-0.002816713284515493,-0.007495475298414322,0.0019147176557297526,0.002398973549334186
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,auc_midshaft,-0.0012546690929987614,-0.016509278531318398,0.013156613639466035,0.007673313763014653
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,auc_proximal,-0.009114209751152402,-0.02576575990977276,0.0069211501404622885,0.00827874440005649
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,auc_hand_till,0.002316633402723589,-0.005252523804158931,0.01015049619331982,0.003921767138513545
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,log_loss,0.21962429947553974,0.1842960684046765,0.2538813160745489,0.017954386507381747
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,brier,0.14322136500852806,0.11953259417308347,0.16602102190413184,0.012031913092880023
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,accuracy,-0.11775878442545118,-0.15384980988593155,-0.08348948262992709,0.01792979158190853
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,balanced_accuracy,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,macro_f1,0.09331689227129497,0.05938804973886381,0.12629070096428696,0.017378262772236395
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,mcc,0.0252571224717677,-0.03112007103997518,0.08127461187196262,0.02910879104342866
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,recall_distal,-0.3633677991137372,-0.3997102526002971,-0.32585676913015055,0.018663789451942314
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,precision_distal,0.10695615830591665,0.07906642149697216,0.1358499486467551,0.014873641108719771
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,precision_proximal,0.205761316872428,0.15583910253170954,0.2575123553127845,0.025909754917565517
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,macro_precision,0.05168406910544526,0.01842236048816254,0.08425506358485556,0.017177798413830707
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,macro_recall,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,f1_tang,0.08537267575430701,0.05290800763185003,0.11736573831299241,0.01664119070259237
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,n_correct,-124.0,-162.0,-88.0,18.87305293436999
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,n_distal_to_proximal,145.0,123.0,168.0,11.371254447678888
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML GB cost_sensitive vs primary,ML GB cost_sensitive,Primary D0 argmax,n_pred_proximal,243.0,216.97500000000005,270.0,13.970659233182408
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,auc_macro,-0.000961333657106267,-0.008509316015433617,0.006781441561498249,0.0038662011525382885
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,auc_distal,-0.00675304063609794,-0.013042339562062822,-0.00023156725471646514,0.003290903714589075
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,auc_midshaft,-0.002930753759218474,-0.013333754910769775,0.00670955307508082,0.005028799856124888
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,auc_proximal,0.00679979342399728,-0.013844745753266725,0.027301337116235863,0.010473247130789946
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,auc_hand_till,0.007912391084543557,0.0002142114365157165,0.016023618156582195,0.004029296906780383
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,log_loss,0.21848327949888968,0.18316425046255008,0.25366735556093856,0.017994275490427928
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,brier,0.14307102558617918,0.1191076279840671,0.16660497061636712,0.012161954568195093
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,accuracy,-0.11775878442545118,-0.15384980988593155,-0.08348948262992709,0.01792979158190853
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,balanced_accuracy,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,macro_f1,0.09331689227129497,0.05938804973886381,0.12629070096428696,0.017378262772236395
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,mcc,0.0252571224717677,-0.03112007103997518,0.08127461187196262,0.02910879104342866
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,recall_distal,-0.3633677991137372,-0.3997102526002971,-0.32585676913015055,0.018663789451942314
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,recall_midshaft,0.27169811320754716,0.218383709379878,0.32500257201646093,0.02716897041016797
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,recall_proximal,0.45045045045045046,0.35294117647058826,0.5445566654879774,0.048470681575197634
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,precision_distal,0.10695615830591665,0.07906642149697216,0.1358499486467551,0.014873641108719771
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,precision_midshaft,-0.1576652678620088,-0.2308280936369614,-0.0888796145494029,0.035968881929915
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,precision_proximal,0.205761316872428,0.15583910253170954,0.2575123553127845,0.025909754917565517
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,macro_precision,0.05168406910544526,0.01842236048816254,0.08425506358485556,0.017177798413830707
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,macro_recall,0.11959358818142013,0.08120965934941851,0.15666586319040648,0.019332458382272294
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,f1_tang,0.08537267575430701,0.05290800763185003,0.11736573831299241,0.01664119070259237
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,n_correct,-124.0,-162.0,-88.0,18.87305293436999
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,n_distal_to_proximal,145.0,123.0,168.0,11.371254447678888
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,n_midshaft_to_proximal,48.0,35.0,62.0,6.859803455765031
+ML GB cost-sensitive vs standard,ML GB cost_sensitive,ML GB standard,n_pred_proximal,243.0,216.97500000000005,270.0,13.970659233182408
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,auc_macro,-0.007899016570227069,-0.03162038716447911,0.01738258280927461,0.012599523690818945
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,auc_distal,-0.017489550268707355,-0.041620285839511176,0.006762181544619631,0.012652333753597278
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,auc_midshaft,-0.007029977971458656,-0.024054021379702466,0.008399386446081951,0.008176605985913084
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,auc_proximal,0.0008224785294849157,-0.05512931770326694,0.060142753514342215,0.030060754019478636
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,auc_hand_till,0.0024444834455703557,-0.02265239663957054,0.029034937708273825,0.013006258528260676
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,accuracy,0.009496676163342821,0.0,0.019011406844106408,0.004837117844276535
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,balanced_accuracy,0.01870256310210605,0.008855366776113496,0.029863334589506463,0.005440542692432672
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,macro_f1,0.026806594555634722,0.013223281429060646,0.04174677226562917,0.007373195539500341
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,mcc,0.03856364336575269,0.006241659679953444,0.0724425238927149,0.017265569479562957
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,recall_distal,-0.011816838995568735,-0.020062337265529494,-0.004418099714112434,0.004123078708996682
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,recall_midshaft,0.0679245283018868,0.038759689922480633,0.09964412811387899,0.015857588888143783
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,recall_proximal,0.0,0.0,0.0,0.0
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,precision_distal,0.0112845138055222,0.005265493190177593,0.018106372421720248,0.0032855990904174484
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,precision_midshaft,-0.004068900040688939,-0.06284109762933494,0.055708766604644626,0.0305559735003191
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,precision_proximal,0.0,0.0,0.0,0.0
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,macro_precision,0.002405204588277754,-0.01806667056434398,0.02374122048665087,0.010809523552254768
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,macro_recall,0.01870256310210605,0.008855366776113496,0.029863334589506463,0.005440542692432672
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,f1_tang,0.011583782478768512,-0.0021438731138116503,0.025937867537697907,0.007239768040709715
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,n_correct,10.0,0.0,20.0,5.093395953700299
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,n_distal_to_proximal,0.0,0.0,0.0,0.0
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,n_midshaft_to_proximal,0.0,0.0,0.0,0.0
+SVM standard: decision_function vs predict_proba,ML SVM standard [decision_function],ML SVM standard,n_pred_proximal,0.0,0.0,0.0,0.0
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,auc_macro,-0.009926159604276341,-0.016378234547850184,-0.0031849590173484575,0.003316252553998342
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,auc_distal,-0.023299758006222637,-0.037747801006369326,-0.00937965689814597,0.007286571990920564
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,auc_midshaft,-0.002815822239249033,-0.013229984119256149,0.008484791773047284,0.0056500299002527786
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,auc_proximal,-0.0036628985673571313,-0.012480309068359348,0.005301218931095879,0.004503451273610391
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,auc_hand_till,-0.0014829131966338505,-0.00844901658098087,0.006248059145897201,0.003738537479742881
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,accuracy,-0.11775878442545107,-0.1530582842115136,-0.0845204178537512,0.017199043095373644
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,balanced_accuracy,0.1079881587225307,0.07010761238179918,0.1447005239464686,0.019442808396449532
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,macro_f1,0.07825261029792008,0.04506626339765439,0.11053628906830704,0.016777047233560997
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,mcc,0.022939030326024124,-0.03153505226927784,0.07812843462547403,0.028240204808572963
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,recall_distal,-0.33087149187592324,-0.3658949913173755,-0.2936685977486589,0.018230399756994354
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,recall_midshaft,0.17735849056603775,0.12260145437485342,0.2328913703960342,0.02798315732834249
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,recall_proximal,0.4774774774774775,0.3839136904761905,0.5701754385964912,0.04858385960027791
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,precision_distal,0.09922650242224507,0.0720546207904787,0.1282217231303508,0.014582089942641633
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,precision_midshaft,-0.09582963620230694,-0.1531215366474393,-0.03872186504659669,0.030084837516594107
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,precision_proximal,0.20306513409961685,0.15355051874811657,0.2526325154523319,0.024780387835329955
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,macro_precision,0.06882066677318488,0.03909879715390058,0.0994200461181904,0.015806159899011782
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,macro_recall,0.1079881587225307,0.07010761238179918,0.1447005239464686,0.019442808396449532
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,f1_tang,0.08766780122105194,0.05549882654277057,0.11922368135250087,0.016426711585163734
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,n_correct,-124.0,-161.02499999999995,-89.0,18.103199659699925
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,n_distal_to_proximal,152.0,130.0,175.0,11.598423145399114
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,n_midshaft_to_proximal,56.0,42.0,72.0,7.439465627611448
+SVM cost_sensitive: decision_function vs predict_proba,ML SVM cost_sensitive [decision_function],ML SVM cost_sensitive,n_pred_proximal,261.0,234.0,288.0,14.29449115004166

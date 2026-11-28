@@ -1,0 +1,98 @@
+{
+ "info": {
+  "primary_name": "M3(df=3)",
+  "age_only_spline": "Age only (spline, df=3)",
+  "n_unseen_test_records": 3,
+  "alpha_primary": 10.0
+ },
+ "bootstrap": {
+  "B": 2000,
+  "redraws": 0,
+  "unit": "prefix cluster",
+  "seed": 2026,
+  "n_clusters_test": 1051
+ },
+ "prior_shift_agreement": {
+  "Primary": {
+   "pct_agreement": 100.0,
+   "n_disagree": 0,
+   "cohen_kappa": 1.0
+  },
+  "M1": {
+   "pct_agreement": 100.0,
+   "n_disagree": 0,
+   "cohen_kappa": 1.0
+  }
+ },
+ "descriptive_tests": {
+  "kruskal_H": 578.4720300963128,
+  "kruskal_p": 2.434415457254168e-126,
+  "kruskal_eps2": 0.10989210298182234,
+  "chi2_sex_class": 161.08329314000264,
+  "chi2_sex_class_p": 1.0500435975569806e-35,
+  "chi2_df": 2,
+  "cramers_v": 0.17491460032115264
+ },
+ "n_test": 1053,
+ "n_train": 4212,
+ "pi_train": [
+  0.6403133903133903,
+  0.2502374169040836,
+  0.10944919278252611
+ ],
+ "selection_primary": {
+  "family": "M3",
+  "df": 3,
+  "name": "M3(df=3)",
+  "knots_inner": [
+   6.0,
+   9.0
+  ],
+  "knots_boundary": [
+   0.4166666666666667,
+   17.0
+  ]
+ },
+ "decision_weights": {
+  "primary": {
+   "D2_ba": {
+    "w": [
+     1.0,
+     2.95,
+     6.55
+    ],
+    "oof_score": 0.49998417736665746,
+    "n_ties": 2
+   },
+   "D3_f1": {
+    "w": [
+     1.0,
+     2.0,
+     2.9
+    ],
+    "oof_score": 0.4838382518260036,
+    "n_ties": 3
+   }
+  },
+  "M1": {
+   "D2_ba": {
+    "w": [
+     1.0,
+     2.15,
+     4.7
+    ],
+    "oof_score": 0.4985387964487848,
+    "n_ties": 1
+   },
+   "D3_f1": {
+    "w": [
+     1.0,
+     1.8,
+     3.3
+    ],
+    "oof_score": 0.4837581558474505,
+    "n_ties": 2
+   }
+  }
+ }
+}

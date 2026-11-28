@@ -1,0 +1,7 @@
+contrast,term,coef,se,OR,OR_lo,OR_hi
+Midshaft vs Distal,Intercept,0.884,0.1022,2.4207,1.9814,2.9573
+Midshaft vs Distal,age_cont,-0.2429,0.0124,0.7843,0.7655,0.8036
+Midshaft vs Distal,male,-0.1284,0.0884,0.8795,0.7396,1.0459
+Proximal vs Distal,Intercept,-0.5084,0.133,0.6014,0.4634,0.7806
+Proximal vs Distal,age_cont,-0.0734,0.016,0.9293,0.9005,0.9589
+Proximal vs Distal,male,-0.9854,0.109,0.3733,0.3015,0.4622

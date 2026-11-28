@@ -1,0 +1,28 @@
+Model,Input / unit,Accuracy %,Precision %,Recall %,F1 %,Source
+URFNet,"dual-view, case level",93.51 ± 0.33,92.46 ± 0.81,92.82 ± 0.40,92.63 ± 0.47,"Tang et al. [6], Table 2"
+Vit_L,"single image, image level",89.25 ± 1.34,87.30 ± 1.11,85.24 ± 2.85,86.25 ± 1.90,"Tang et al. [6], Table 2"
+Vit_S,"single image, image level",88.22 ± 0.45,87.15 ± 0.34,83.08 ± 1.30,85.06 ± 0.74,"Tang et al. [6], Table 2"
+Vit_B,"single image, image level",88.14 ± 1.54,86.20 ± 1.32,83.06 ± 3.34,84.60 ± 2.37,"Tang et al. [6], Table 2"
+DenseNet121,"single image, image level",86.64 ± 0.64,85.90 ± 0.92,77.28 ± 1.87,81.35 ± 1.21,"Tang et al. [6], Table 2"
+Vit_Ti,"single image, image level",85.77 ± 0.83,83.65 ± 0.98,78.90 ± 1.64,81.20 ± 1.27,"Tang et al. [6], Table 2"
+Deit_B,"single image, image level",85.53 ± 0.73,85.90 ± 0.77,74.39 ± 1.19,79.73 ± 0.91,"Tang et al. [6], Table 2"
+VGG19,"single image, image level",85.09 ± 0.47,82.29 ± 1.17,74.09 ± 2.24,77.95 ± 1.13,"Tang et al. [6], Table 2"
+ResNet34,"single image, image level",85.01 ± 1.15,84.14 ± 1.27,74.75 ± 2.18,79.16 ± 1.74,"Tang et al. [6], Table 2"
+Deit_S,"single image, image level",84.61 ± 2.10,83.02 ± 3.50,75.49 ± 3.56,79.07 ± 3.51,"Tang et al. [6], Table 2"
+VGG16,"single image, image level",83.91 ± 1.24,81.36 ± 1.66,71.97 ± 2.89,76.37 ± 2.25,"Tang et al. [6], Table 2"
+Deit_Ti,"single image, image level",83.58 ± 1.92,81.41 ± 2.05,72.86 ± 4.33,76.88 ± 3.33,"Tang et al. [6], Table 2"
+ResNet18,"single image, image level",80.27 ± 0.94,82.12 ± 0.79,62.82 ± 1.96,71.18 ± 1.37,"Tang et al. [6], Table 2"
+EfficientNet_B0,"single image, image level",79.01 ± 1.64,73.33 ± 2.73,69.68 ± 2.24,71.45 ± 2.42,"Tang et al. [6], Table 2"
+AlexNet,"single image, image level",73.43 ± 0.29,75.20 ± 1.64,51.93 ± 0.42,61.43 ± 0.59,"Tang et al. [6], Table 2"
+MobileNet_V3_Small,"single image, image level",69.06 ± 1.07,79.10 ± 1.18,42.01 ± 1.65,54.87 ± 1.65,"Tang et al. [6], Table 2"
+Test-sample ceiling (age × sex)†,age + sex; case = image level,68.1 (65.3–70.8),44.0 (41.0–47.1),40.9 (39.0–42.7),42.4 (40.1–44.7); macro-F1 39.4,this study
+"Age + sex, M1 (argmax)",age + sex; case = image level,68.0 (65.2–70.8),43.8 (40.8–46.7),40.9 (39.0–42.8),42.3 (40.0–44.5); macro-F1 39.4,this study
+"Age + sex, M3(df=3) (argmax)",age + sex; case = image level,68.0 (65.2–70.8),43.8 (40.8–46.7),40.9 (39.0–42.8),42.3 (40.0–44.5); macro-F1 39.4,this study
+ResNet50,"single image, image level",67.13 ± 1.16,47.09 ± 0.50,37.86 ± 1.92,41.95 ± 1.27,"Tang et al. [6], Table 2"
+EfficientFormer_L3,"single image, image level",66.99 ± 0.62,44.22 ± 0.87,38.27 ± 1.02,41.03 ± 0.90,"Tang et al. [6], Table 2"
+EfficientFormer_L1,"single image, image level",66.74 ± 0.97,76.50 ± 1.44,38.25 ± 1.65,51.00 ± 1.76,"Tang et al. [6], Table 2"
+MobileNet_V2,"single image, image level",66.61 ± 0.50,46.58 ± 0.76,37.00 ± 0.70,41.24 ± 0.67,"Tang et al. [6], Table 2"
+EfficientNet_B1,"single image, image level",65.65 ± 1.13,65.35 ± 4.30,38.01 ± 2.56,47.98 ± 2.19,"Tang et al. [6], Table 2"
+DenseNet169,"single image, image level",64.61 ± 0.29,37.92 ± 2.79,34.15 ± 0.58,35.91 ± 1.56,"Tang et al. [6], Table 2"
+Always distal,age + sex; case = image level,64.3 (61.3–67.1),21.4 (20.4–22.4),33.3 (33.3–33.3),26.1 (25.3–26.8); macro-F1 26.1,this study
+"Age + sex, M3(df=3) (equal-prior rule D1)",age + sex; case = image level,56.3 (53.3–59.3),49.0 (46.1–51.9),52.9 (48.9–57.0),50.9 (47.4–54.2); macro-F1 48.8,this study

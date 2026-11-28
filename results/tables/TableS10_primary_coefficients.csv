@@ -1,0 +1,13 @@
+contrast,term,coef,se,coef_lo,coef_hi,OR,OR_lo,OR_hi
+Midshaft vs Distal,Intercept,-0.823,0.0884,-0.9963,-0.6497,0.4391,0.3693,0.5222
+Midshaft vs Distal,spline basis 1,-0.7357,0.1082,-0.9479,-0.5236,0.4791,0.3876,0.5924
+Midshaft vs Distal,spline basis 2,-1.5996,0.1685,-1.9298,-1.2694,0.202,0.1452,0.281
+Midshaft vs Distal,spline basis 3,-0.7925,0.503,-1.7784,0.1933,0.4527,0.1689,1.2133
+Midshaft vs Distal,male,0.3593,0.1987,-0.0301,0.7487,1.4323,0.9703,2.1143
+Midshaft vs Distal,age_cont:male,-0.0818,0.029,-0.1387,-0.0249,0.9215,0.8705,0.9754
+Proximal vs Distal,Intercept,-1.1569,0.0957,-1.3446,-0.9693,0.3144,0.2606,0.3794
+Proximal vs Distal,spline basis 1,0.464,0.184,0.1034,0.8245,1.5904,1.109,2.2808
+Proximal vs Distal,spline basis 2,0.1955,0.2441,-0.2829,0.6739,1.216,0.7536,1.962
+Proximal vs Distal,spline basis 3,-1.8733,0.7135,-3.2718,-0.4747,0.1536,0.0379,0.622
+Proximal vs Distal,male,-1.0686,0.3111,-1.6783,-0.4589,0.3435,0.1867,0.632
+Proximal vs Distal,age_cont:male,0.016,0.0415,-0.0653,0.0974,1.0162,0.9368,1.1023

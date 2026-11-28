@@ -1,0 +1,30 @@
+contrast,se,ci_halfwidth,mdd_80,power_delta_0.01,power_delta_0.02,power_delta_0.03
+primary vs M1,0.0026,0.005,0.0074,0.9674,1.0,1.0
+primary vs M1 (family row),0.0026,0.005,0.0074,0.9674,1.0,1.0
+primary vs cell reference,0.0044,0.0085,0.0124,0.6177,0.9947,1.0
+primary vs age only (linear),0.0114,0.0221,0.0319,0.1421,0.4199,0.7507
+primary vs age only (spline),0.0092,0.0185,0.0258,0.1916,0.5822,0.9017
+primary vs sex only,0.0134,0.027,0.0376,0.1154,0.3187,0.6071
+D4 vs D0 (primary),0.0035,0.0068,0.0098,0.819,0.9999,1.0
+D4 vs D0 (M1),0.0082,0.0163,0.023,0.23,0.6836,0.9551
+D4+temperature vs D0 (primary),0.0035,0.0068,0.0098,0.819,0.9999,1.0
+D4+Dirichlet vs D0 (primary),0.0011,0.0022,0.0032,1.0,1.0,1.0
+ceiling vs primary,0.0076,0.0149,0.0214,0.2584,0.7455,0.9756
+cross-fitted ceiling vs primary,0.0086,0.0168,0.0239,0.2154,0.6475,0.9392
+ML LR standard vs primary,0.003,0.0057,0.0083,0.9224,1.0,1.0
+ML LR cost_sensitive vs primary,0.008,0.0161,0.0225,0.2375,0.7008,0.9617
+ML LR cost-sensitive vs standard,0.0086,0.017,0.0241,0.2136,0.6427,0.9368
+ML GNB standard vs primary,0.004,0.0079,0.0112,0.7068,0.9988,1.0
+ML GNB cost_sensitive vs primary,0.0028,0.0054,0.0078,0.946,1.0,1.0
+ML GNB cost-sensitive vs standard,0.0041,0.0079,0.0113,0.6941,0.9985,1.0
+ML SVM standard vs primary,0.0129,0.0254,0.0362,0.121,0.3407,0.6418
+ML SVM cost_sensitive vs primary,0.0071,0.0139,0.0198,0.294,0.8091,0.989
+ML SVM cost-sensitive vs standard,0.0126,0.0252,0.0353,0.1245,0.3542,0.6621
+ML RF standard vs primary,0.0022,0.0043,0.0061,0.9959,1.0,1.0
+ML RF cost_sensitive vs primary,0.003,0.0059,0.0083,0.9212,1.0,1.0
+ML RF cost-sensitive vs standard,0.0035,0.0069,0.0097,0.8201,0.9999,1.0
+ML GB standard vs primary,0.0039,0.0077,0.0109,0.7303,0.9993,1.0
+ML GB cost_sensitive vs primary,0.0038,0.0073,0.0105,0.7585,0.9996,1.0
+ML GB cost-sensitive vs standard,0.0039,0.0076,0.0108,0.7345,0.9993,1.0
+SVM standard: decision_function vs predict_proba,0.0126,0.0245,0.0353,0.1247,0.3549,0.6631
+SVM cost_sensitive: decision_function vs predict_proba,0.0033,0.0066,0.0093,0.8544,1.0,1.0

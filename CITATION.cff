@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the PediURF dataset."
+title: "PediURF non-imaging baseline: analysis code"
+type: software
+license: MIT
+authors:
+  - family-names: Kızılkaya
+    given-names: Volkan
+  - family-names: Aslanyürek
+    given-names: Murat
+  - family-names: Aslanyürek
+    given-names: Canan
+  - family-names: Levent
+    given-names: Ali
+version: "1.0.0"
+date-released: "2026-11-24"
+repository-code: "[GITHUB URL]"
+references:
+  - type: dataset
+    title: "PediURF: A comprehensive X-ray dataset for pediatric ulna and radius fractures analysis"
+    doi: "10.6084/m9.figshare.29998954"

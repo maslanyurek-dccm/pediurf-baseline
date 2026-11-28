@@ -1,0 +1,5 @@
+Item,Content
+Problem,Published PediURF image models are compared only with each other; how much of the site label age and sex already explain is unknown.
+Research questions,"(1) How well do age and sex predict fracture site as a probability, a ranking and a decision? (2) What is the ceiling for any age-and-sex model on the official test set? (3) Do published image models exceed this baseline? (4) How do decision rules and class weighting trade proximal recall against precision and calibration?"
+Objectives,"Select a parametric multinomial model in the training data, evaluate it once on the official test set with cluster-bootstrap CIs, compare it with published results and check its robustness."
+Contributions,A reproducible non-imaging baseline with the full age-by-sex cell table; test-sample information ceilings; a comparison with all published PediURF image models; decision-rule and calibration results; open code.

@@ -1,0 +1,13 @@
+Model,Input,Accuracy %,Precision %,Recall %,F1 %
+URFNet,Two views,93.51,92.46,92.82,92.63
+Vit_L,Single image,89.25,87.30,85.24,86.25
+MobileNet_V3_Small,Single image,69.06,79.10,42.01,54.87
+Ceiling for age and sex,Age and sex,68.1 (65.3–70.8),44.0,40.9,42.4
+"Age and sex, selected model",Age and sex,68.0 (65.2–70.8),43.8,40.9,42.3
+ResNet50,Single image,67.13,47.09,37.86,41.95
+EfficientFormer_L3,Single image,66.99,44.22,38.27,41.03
+EfficientFormer_L1,Single image,66.74,76.50,38.25,51.00
+MobileNet_V2,Single image,66.61,46.58,37.00,41.24
+EfficientNet_B1,Single image,65.65,65.35,38.01,47.98
+DenseNet169,Single image,64.61,37.92,34.15,35.91
+Always distal,None,64.3 (61.3–67.1),21.4,33.3,26.1
