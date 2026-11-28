@@ -14,7 +14,7 @@ authors:
     given-names: Ali
 version: "1.0.0"
 date-released: "2026-11-24"
-repository-code: "[GITHUB URL]"
+repository-code: "repository-code: "https://github.com/maslanyurek-dccm/pediurf-baseline"
 references:
   - type: dataset
     title: "PediURF: A comprehensive X-ray dataset for pediatric ulna and radius fractures analysis"
