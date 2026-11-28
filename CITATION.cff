@@ -13,7 +13,7 @@ authors:
   - family-names: Levent
     given-names: Ali
 version: "1.0.0"
-date-released: "2026-11-24"
+date-released: "2026-11-28"
 repository-code: "repository-code: "https://github.com/maslanyurek-dccm/pediurf-baseline"
 references:
   - type: dataset
