@@ -381,7 +381,7 @@ def main():
         N[f"rob_enc_{rk}_auc"] = rget("encoding", row, "auc_macro")
     for lab in ("primary", "sensitivity"):
         t = robm["temporal"][lab]; k = "temp" if lab == "primary" else "temp2"
-        N[f"rob_{k}_ntrain"] = f"{t['n_train']:,}"; N[f"rob_{k}_moved"] = f"{t['n_moved_to_early']}"
+        N[f"rob_{k}_ntrain"] = f"{t['n_train']:,}"; N[f"rob_{k}_excluded"] = f"{t['n_excluded']}"
         N[f"rob_{k}_selected"] = f"{t['primary_selected']['name']}"
     N["rob_rxc_removed"] = f"{robm['repeated']['excl_cross_split_prefixes']['n_removed']}"
     N["rob_rxa_removed"] = f"{robm['repeated']['excl_all_repeated_prefixes']['n_removed']}"

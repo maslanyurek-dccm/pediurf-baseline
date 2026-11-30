@@ -108,7 +108,7 @@ Records with identifiers that are not 18 characters long (identifiers are not sh
 | 2023 | 596 | 471 | 125 | 62.2 | 24.0 | 13.8 | 75.3 | 8.26 |
 | 2024 | 139 | 109 | 30 | 62.6 | 25.9 | 11.5 | 83.5 | 8.58 |
 
-- Temporal split sizes (all records): < 2021: 3,331; ≥ 2021: 1,934. < 2022: 3,917; ≥ 2022: 1,348.
+- Temporal split sizes (all records): < 2021: 3,331; ≥ 2021: 1,934. < 2022: 3,917; ≥ 2022: 1,348. These are counts by record date. The temporal analysis trains on records before the cut and tests on prefixes that start on or after it, so later records of prefixes that started earlier are left out (see results/robustness_meta.json).
 
 ## 5. Repeated 6-digit prefixes (possible repeat patients)
 

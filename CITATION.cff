@@ -12,9 +12,9 @@ authors:
     given-names: Canan
   - family-names: Levent
     given-names: Ali
-version: "1.0.0"
-date-released: "2026-11-24"
-repository-code: "[GITHUB URL]"
+version: "1.0.1"
+date-released: "2026-11-30"
+repository-code: "https://github.com/maslanyurek-dccm/pediurf-baseline"
 references:
   - type: dataset
     title: "PediURF: A comprehensive X-ray dataset for pediatric ulna and radius fractures analysis"

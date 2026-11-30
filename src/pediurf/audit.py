@@ -183,7 +183,10 @@ def main():
     J.update(n_before_2021=int((a.date < cut1).sum()), n_from_2021=int((a.date >= cut1).sum()),
              n_before_2022=int((a.date < cut2).sum()), n_from_2022=int((a.date >= cut2).sum()))
     add(f"\n- Temporal split sizes (all records): < 2021: {J['n_before_2021']:,}; ≥ 2021: "
-        f"{J['n_from_2021']:,}. < 2022: {J['n_before_2022']:,}; ≥ 2022: {J['n_from_2022']:,}.")
+        f"{J['n_from_2021']:,}. < 2022: {J['n_before_2022']:,}; ≥ 2022: {J['n_from_2022']:,}. These are counts "
+        "by record date. The temporal analysis trains on records before the cut and tests on prefixes that "
+        "start on or after it, so later records of prefixes that started earlier are left out (see "
+        "results/robustness_meta.json).")
     add("")
 
     # ------------------------------------------------------------------ 5. repeated prefixes

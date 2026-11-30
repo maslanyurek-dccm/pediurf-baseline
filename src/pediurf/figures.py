@@ -30,7 +30,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def fig1_flow(aud, meta, sel):
+def fig1_flow(aud, meta, sel, rob):
     """Study workflow. Box sizes are computed from the rendered text so that nothing overflows."""
     fig = plt.figure(figsize=(7.2, 8.6))
     ax = fig.add_axes([0, 0, 1, 1]); ax.axis("off"); ax.set_xlim(0, 100); ax.set_ylim(0, 120)
@@ -62,7 +62,7 @@ def fig1_flow(aud, meta, sel):
     B = f"{meta['bootstrap']['B']:,}"
     C = {
         "data": ("PediURF metadata (figshare, version 2)",
-                 [f"{aud['n_total']:,} children with a confirmed forearm fracture",
+                 [f"{aud['n_total']:,} records with a confirmed forearm fracture",
                   "Predictors: age and sex", "Outcome: distal, midshaft or proximal"]),
         "audit": ("Data audit",
                   [f"Examination dates {aud['date_min'][:4]}–{aud['date_max'][:4]}",
@@ -72,6 +72,8 @@ def fig1_flow(aud, meta, sel):
                   [f"Training set: n = {aud['n_train']:,}", f"Test set: n = {aud['n_test']:,}"]),
         "second": ("Secondary designs",
                    ["Temporal split: 2013–2020 vs 2021–2024", "(alternative cut-point 2022)",
+                    "Later records of earlier prefixes excluded",
+                    f"({rob['temporal']['primary']['n_excluded']} and {rob['temporal']['sensitivity']['n_excluded']} records)",
                     "Grouped CV on all records (10 × 5)"]),
         "select": ("Model selection (training set only)",
                    ["5 × 5 CV grouped by prefix", "M0–M4, spline df 3–5", "Log-loss with one-SE rule",
@@ -80,7 +82,7 @@ def fig1_flow(aud, meta, sel):
         "robust": ("Robustness",
                    ["Temporal validation", "Exclusion of repeated prefixes", "Age encoding, infants",
                     "α sensitivity", "Precision (MDD)"]),
-        "evaluation": ("Single evaluation on the test set",
+        "evaluation": ("Test-set evaluation (re-run in revision)",
                  ["Probabilities: log-loss, Brier score, calibration", "Ranking: one-vs-rest and Hand–Till AUC",
                   "Labels: accuracy, BA, macro-F1, MCC,", "recall and precision",
                   f"Paired cluster bootstrap, B = {B}"]),
@@ -185,28 +187,30 @@ def fig3_calibration(pred):
 def fig4_decisions(cms, curve, meta):
     keys = [("Primary D0 argmax", "D0 argmax"), ("Primary D1 equal-prior", "D1 equal-prior"),
             ("Primary D2 BA-weights", "D2 BA-optimised weights"), ("Primary D4 cost-sensitive", "D4 cost-sensitive")]
-    fig = plt.figure(figsize=(12, 3.5))
+    fig = plt.figure(figsize=(10, 7.0))
+    gs = fig.add_gridspec(2, 3, width_ratios=[1, 1, 1.35])
     for i, (k, lab) in enumerate(keys):
-        ax = fig.add_subplot(1, 5, i + 1)
+        ax = fig.add_subplot(gs[i // 2, i % 2])
         C = np.array(cms[k]); R = C / C.sum(1, keepdims=True)
         ax.imshow(R, cmap="Blues", vmin=0, vmax=1)
         for a in range(3):
             for b in range(3):
-                ax.text(b, a, f"{C[a, b]}\n({R[a, b]:.0%})", ha="center", va="center", fontsize=6.5,
+                ax.text(b, a, f"{C[a, b]}\n({R[a, b]:.0%})", ha="center", va="center", fontsize=10,
                         color="white" if R[a, b] > 0.6 else "black")
-        ax.set_xticks(range(3)); ax.set_xticklabels(["D", "M", "P"]); ax.set_yticks(range(3))
-        ax.set_yticklabels(["D", "M", "P"] if i == 0 else []); ax.set_title(lab, fontsize=8)
-        ax.set_xlabel("Predicted"); ax.spines[:].set_visible(False)
-        if i == 0: ax.set_ylabel("True")
-    ax = fig.add_subplot(1, 5, 5)
+        ax.set_xticks(range(3)); ax.set_xticklabels(["D", "M", "P"], fontsize=9); ax.set_yticks(range(3))
+        ax.set_yticklabels(["D", "M", "P"], fontsize=9); ax.set_title(lab, fontsize=10)
+        ax.set_xlabel("Predicted", fontsize=9); ax.spines[:].set_visible(False)
+        ax.set_ylabel("True", fontsize=9)
+    ax = fig.add_subplot(gs[:, 2])
     for c, lab, col in [("recall_proximal", "Proximal recall", COL["Proximal"]), ("precision_proximal", "Proximal precision", "#805ad5"),
                         ("accuracy", "Accuracy", "black"), ("balanced_accuracy", "Balanced accuracy", "grey")]:
-        ax.plot(curve.w_prox, curve[c], color=col, lw=1.2, label=lab)
+        ax.plot(curve.w_prox, curve[c], color=col, lw=1.5, label=lab)
     ax.axvline(1 / meta["pi_train"][2] * meta["pi_train"][0], ls=":", color="grey", lw=0.8)
-    ax.set_xlabel("Proximal weight (distal = midshaft = 1)", fontsize=7); ax.set_ylim(0, 1.05)
-    ax.legend(frameon=False, fontsize=6, loc="upper center", bbox_to_anchor=(0.5, -0.25), ncol=2)
-    ax.set_title("Trade-off (test set; dotted = D1)", fontsize=8)
-    fig.tight_layout(w_pad=1.2); save(fig, "Figure4_decision_rules")
+    ax.set_xlabel("Proximal weight (distal = midshaft = 1)", fontsize=9); ax.set_ylim(0, 1.05)
+    ax.tick_params(labelsize=9)
+    ax.legend(frameon=False, fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=1)
+    ax.set_title("Exploratory trade-off on test set\n(dotted line = D1)", fontsize=10)
+    fig.subplots_adjust(left=0.06, right=0.98, top=0.92, bottom=0.2, wspace=0.35, hspace=0.6); save(fig, "Figure4_decision_rules")
 
 
 def fig5_tang(tang, base):
@@ -216,13 +220,14 @@ def fig5_tang(tang, base):
     for ax, col, sd, bkey, title in [(axes[0], "accuracy_pct", "accuracy_sd", "accuracy", "Accuracy (%)"),
                                      (axes[1], "recall_pct", "recall_sd", "macro_recall", "Recall (%): macro recall or balanced accuracy")]:
         colors = ["#c53030" if v < 100 * base["Primary D0 argmax"]["accuracy"][0] else "#4a5568" for v in t.accuracy_pct]
-        ax.errorbar(t[col], ypos, xerr=t[sd], fmt="o", ms=3.5, color="#4a5568", ecolor="#a0aec0", lw=0.8, zorder=3)
+        ax.errorbar(t[col], ypos, xerr=t[sd], fmt="o", ms=3.5, color="#4a5568", ecolor="#a0aec0", lw=0.8, zorder=3,
+                    label="Image model, mean ± SD over 5 seeds" if ax is axes[0] else None)
         ax.scatter(t[col], ypos, s=12, c=colors, zorder=4)
         for name, ls, c in [("Majority (always distal; training priors)", ":", "black"), ("Primary D0 argmax", "-", "#2b6cb0"),
                             ("Test-sample ceiling", "--", "#2f855a")]:
             est, lo, hi = base[name][bkey]
             ax.axvline(100 * est, ls=ls, color=c, lw=1, label={"Majority (always distal; training priors)": "Always distal",
-                                                              "Primary D0 argmax": "Age + sex (primary model)",
+                                                              "Primary D0 argmax": "Age + sex model (band: bootstrap 95% CI)",
                                                               "Test-sample ceiling": "Test-sample ceiling (age × sex)"}[name])
             if name == "Primary D0 argmax":
                 ax.axvspan(100 * lo, 100 * hi, color=c, alpha=0.1, lw=0)
@@ -248,6 +253,7 @@ def main():
     res = ROOT / "results"
     aud = json.loads((res / "audit.json").read_text()); meta = json.loads((res / "evaluation_meta.json").read_text())
     sel = json.loads((res / "selection.json").read_text())
+    rob = json.loads((res / "robustness_meta.json").read_text())
     pred = dict(np.load(ROOT / "data_derived/test_predictions.npz", allow_pickle=False))
     cms = json.loads((res / "confusion_matrices.json").read_text())
     curve = pd.read_csv(res / "tradeoff_curve.csv")
@@ -255,7 +261,7 @@ def main():
     base = {r: {m: tuple(tm[(tm.row == r) & (tm.metric == m)][["est", "lo", "hi"]].values[0])
                 for m in ("accuracy", "macro_recall")} for r in
             ["Majority (always distal; training priors)", "Primary D0 argmax", "Test-sample ceiling"]}
-    fig1_flow(aud, meta, sel); fig2_probabilities(sel, pred); fig3_calibration(pred)
+    fig1_flow(aud, meta, sel, rob); fig2_probabilities(sel, pred); fig3_calibration(pred)
     fig4_decisions(cms, curve, meta); fig5_tang(pd.read_csv(ROOT / "inputs/tang_table2.csv"), base); figS_years()
     print("figures written")
 

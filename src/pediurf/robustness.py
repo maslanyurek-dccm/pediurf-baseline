@@ -45,15 +45,22 @@ def temporal(tr, te, cfg):
     for label, cut in [("primary", cfg["temporal"]["cutoff_primary"]), ("sensitivity", cfg["temporal"]["cutoff_sensitivity"])]:
         cut = pd.Timestamp(cut)
         first = a.groupby("prefix")["date"].transform("min")
-        early = first < cut                       # whole prefix goes to the earlier period
-        t_tr, t_te = a[early].reset_index(drop=True), a[~early].reset_index(drop=True)
+        # training: records before the cut; test: prefixes that start on or after the cut;
+        # later records of prefixes that started before the cut are left out of both sets
+        keep_tr, keep_te = a["date"] < cut, first >= cut
+        excluded = ~(keep_tr | keep_te)
+        t_tr, t_te = a[keep_tr].reset_index(drop=True), a[keep_te].reset_index(drop=True)
+        assert not set(t_tr["prefix"]) & set(t_te["prefix"])
+        assert len(t_tr) + len(t_te) + int(excluded.sum()) == len(a)
         sel, table, alpha_tab, _ = select_parametric(t_tr, cfg)
         prim = Spec(sel["primary"]["family"], sel["primary"]["df"])
         alpha = float(sel["alpha"]["chosen"])
         preds = _std_preds(t_tr, t_te, prim, alpha)
         rows += eval_ci(t_te["y"].values, t_te["prefix"].values, preds, cfg, f"temporal_{label}")
         meta[label] = {"cutoff": str(cut.date()), "n_train": int(len(t_tr)), "n_test": int(len(t_te)),
-                       "n_moved_to_early": int(((a["date"] >= cut) & early).sum()),
+                       "n_excluded": int(excluded.sum()),
+                       "train_dates": [str(t_tr["date"].min().date()), str(t_tr["date"].max().date())],
+                       "test_dates": [str(t_te["date"].min().date()), str(t_te["date"].max().date())],
                        "primary_selected": sel["primary"], "alpha_selected": alpha,
                        "train_class_pct": (100 * np.bincount(t_tr.y, minlength=3) / len(t_tr)).tolist(),
                        "test_class_pct": (100 * np.bincount(t_te.y, minlength=3) / len(t_te)).tolist()}

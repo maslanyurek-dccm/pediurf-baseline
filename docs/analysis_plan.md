@@ -162,10 +162,15 @@ confusion matrices. Tang-comparable metrics (§10).
 
 ## 11. Robustness and secondary analyses
 
-- **Temporal split:** all records ordered by date; prefixes with records on both sides of the cut are
-  assigned wholly to the earlier period. Primary cut 2021-01-01 (2013–2020 → 2021–2024), sensitivity
+- **Temporal split:** training uses the records dated before the cut and testing uses the prefixes
+  whose first record falls on or after the cut. Later records of prefixes that started before the
+  cut are left out (amended on 2026-11-29, see the note below). Primary cut 2021-01-01 (2013–2020 → 2021–2024), sensitivity
   2022-01-01. Full §3–§4 selection repeated on the temporal training part; evaluated once on the
   later part. Reported as secondary, not replacing the official split.
+  *Amendment, 2026-11-29.* The frozen plan assigned such prefixes wholly to the earlier period, which
+  placed 10 (2021 cut) and 12 (2022 cut) records dated after the cut in the training data. The rule
+  was changed to keep the training period strictly before the cut. Test sets, model settings and
+  seeds are unchanged; the macro AUC of the selected model was 0.675 and 0.674 under both rules.
 - **Repeated prefixes:** test-set re-evaluation of the already-fitted models (a) excluding test
   records whose prefix also occurs in training; (b) excluding all records with repeated prefixes from
   the test set. Training fits unchanged.
